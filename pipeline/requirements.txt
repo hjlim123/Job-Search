@@ -1,0 +1,4 @@
+# Phase 1 dependencies. Refresh by running `pip freeze > pipeline/requirements.txt`
+# after a clean install if you want to lock to whatever resolved on your machine.
+python-jobspy==1.1.79
+pandas==2.2.3

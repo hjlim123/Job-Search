@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Pipeline outputs (regenerated daily; don't pollute git)
+results/*
+!results/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
